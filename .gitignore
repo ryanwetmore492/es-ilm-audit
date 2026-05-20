@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Reports
+*.json
+*.md
+!README.md
+!docs/*.md
+
+# Certs / secrets
+*.crt
+*.key
+*.pem
+
+# IDE
+.idea/
+.vscode/
+*.swp
